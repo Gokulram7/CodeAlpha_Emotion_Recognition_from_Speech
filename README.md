@@ -53,3 +53,44 @@ Download the trained model here:
 
 [Emotion Recognition Model]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1WONUDbdJORZGhNAY3TFoP04Aa1H9njJw/view?usp=sharing))
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Project Results
+
+The CNN model was trained using MFCC features extracted from the RAVDESS speech dataset.
+
+Evaluation metrics include:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+## Project Structure
+
+- `CodeAlpha_Emotion_Recognition_from_Speech.ipynb` — Project implementation
+- `requirements.txt` — Required Python libraries
+- `emotion_recognition_model.keras` — Trained model (Google Drive link)
+
+## Future Improvements
+
+- Test with additional speech datasets.
+- Improve model generalization.
+- Develop a simple audio-upload prediction interface.
+
+## Author
+
+Machine Learning Internship Project — CodeAlpha
+
+
