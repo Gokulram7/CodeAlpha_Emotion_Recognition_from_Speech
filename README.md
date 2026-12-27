@@ -43,3 +43,13 @@ This is an educational machine learning project and its predictions are not a re
 
 ## Dataset Attribution
 RAVDESS dataset by Livingstone and Russo (2018). Please follow the dataset's CC BY-NC-SA 4.0 license and attribution requirements.
+
+
+
+
+## Trained Model
+
+Download the trained model here:
+
+[Emotion Recognition Model]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1WONUDbdJORZGhNAY3TFoP04Aa1H9njJw/view?usp=sharing))
+
