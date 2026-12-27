@@ -1,2 +1,45 @@
-# CodeAlpha_Emotion_Recognition_from_Speech
-Speech Emotion Recognition using MFCC features and CNN with the RAVDESS dataset.
+# Speech Emotion Recognition
+
+## Project Overview
+This project uses Deep Learning to recognize human emotions from speech audio recordings.
+
+## Dataset
+RAVDESS (Ryerson Audio-Visual Database of Emotional Speech and Song).
+
+Dataset: https://zenodo.org/records/1188976
+
+## Technologies
+- Python
+- TensorFlow and Keras
+- Librosa
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## Methodology
+1. Load speech audio files.
+2. Extract MFCC features.
+3. Encode emotion labels.
+4. Split the dataset into training and testing sets.
+5. Build and train a CNN model.
+6. Evaluate model performance.
+
+## Emotion Categories
+- Neutral
+- Calm
+- Happy
+- Sad
+- Angry
+- Fearful
+- Disgust
+- Surprised
+
+## Model
+Convolutional Neural Network (CNN).
+
+## Disclaimer
+This is an educational machine learning project and its predictions are not a reliable assessment of a person's actual emotional state.
+
+## Dataset Attribution
+RAVDESS dataset by Livingstone and Russo (2018). Please follow the dataset's CC BY-NC-SA 4.0 license and attribution requirements.
